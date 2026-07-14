@@ -25,11 +25,13 @@ El objetivo es tener un sitio web profesional con identidad digital completa (do
 
 ### Sistema Casa Ágora Admin
 - [x] Plan detallado creado en `docs/setup/02-plan-sistema-admin.md`
-- [ ] Ejecutar Fase 0: setup Next.js + Supabase + auth + roles + menú dinámico
-- [ ] Ejecutar Fase 1: módulo cafetería (productos, mesas, pedidos, KDS, caja)
-- [ ] Ejecutar Fase 2: dashboard y reportes
-- [ ] Ejecutar Fase 3: deploy en `admin.casaagora.com.co`
+- [x] Fase 0: setup Next.js + Supabase + auth + roles + menú dinámico
+- [x] Fase 1: módulo cafetería (productos, mesas, pedidos, KDS, caja)
+- [x] Fase 2: dashboard y reportes
+- [x] Fase 3: deploy en `admin.casaagora.com.co`
+- [x] RBAC funcional: middleware + sidebar dinámico + auth context (13 Jul 2026)
 - [ ] Futuros módulos: Airbnb, Coworking
+- [ ] Verificar touch events en iPad para roles no-admin
 
 ## Decisiones tomadas
 
@@ -55,3 +57,7 @@ El objetivo es tener un sitio web profesional con identidad digital completa (do
 - `docs/setup/02-plan-sistema-admin.md` — **Plan detallado para ejecutar el sistema Casa Ágora Admin** (módulo cafetería primero)
 - `docs/decisiones/stack-tecnologico.md` — Decisiones de tecnología
 - `docs/progreso/` — Log cronológico de sesiones de trabajo
+- `src/proxy.ts` — Middleware RBAC (Next.js 16 lo detecta automáticamente)
+- `src/contexts/auth-context.tsx` — AuthProvider + useAuth (user, role, fullName)
+- `src/components/admin/sidebar.tsx` — Sidebar dinámico desde menu_items + menu_permissions
+- `src/components/admin/permission-gate.tsx` — Wrapper de UI que filtra por rol
