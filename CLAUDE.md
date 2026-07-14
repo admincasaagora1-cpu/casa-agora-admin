@@ -18,22 +18,29 @@ El objetivo es tener un sitio web profesional con identidad digital completa (do
 ## Estado actual (julio 2026)
 
 ### Identidad digital
-- [ ] Registrar dominio `casaagora.com` en Cloudflare Registrar (~$9.77 USD/año)
-- [ ] Configurar correos corporativos con Zoho Mail Free (hasta 5 cuentas)
-- [ ] Verificar MX, SPF y DKIM en Cloudflare DNS
+- [x] Dominio `casaagora.com.co` registrado en Cloudflare Registrar
+- [x] WHOIS Privacy activado
+- [x] Correo corporativo `contacto@casaagora.com.co` con Zoho Mail Lite ($12/año)
+- [x] MX, SPF y DKIM configurados automáticamente
 
-### Proyecto web
-- [ ] Definir stack tecnológico
-- [ ] Scaffolding inicial
-- [ ] Diseño y UI
+### Sistema Casa Ágora Admin
+- [x] Plan detallado creado en `docs/setup/02-plan-sistema-admin.md`
+- [ ] Ejecutar Fase 0: setup Next.js + Supabase + auth + roles + menú dinámico
+- [ ] Ejecutar Fase 1: módulo cafetería (productos, mesas, pedidos, KDS, caja)
+- [ ] Ejecutar Fase 2: dashboard y reportes
+- [ ] Ejecutar Fase 3: deploy en `admin.casaagora.com.co`
+- [ ] Futuros módulos: Airbnb, Coworking
 
 ## Decisiones tomadas
 
 | Decisión | Elección | Razón |
 |---|---|---|
-| Dominio | Cloudflare Registrar | Precio at-cost sin markup, sin sorpresas en renovación |
-| Correos | Zoho Mail Free | Gratis hasta 5 usuarios con dominio propio |
-| Repo | GitHub | Para que la dueña pueda clonar y continuar desde su computador |
+| Dominio | Cloudflare Registrar (casaagora.com.co) | Precio at-cost, TLD colombiano |
+| Correos | Zoho Mail Lite ($12/año) | Inbox real profesional, app móvil |
+| Repo | GitHub | Handoff entre desarrolladores |
+| Stack sistema | Next.js 16 + Supabase + Vercel (mismo que Domov) | Patrón probado, reusable |
+| Arquitectura | Monoproyecto con módulos internos | Cafetería + Airbnb + Coworking en un solo repo |
+| Nombre sistema | `casa-agora-admin` | Panel administrativo unificado |
 
 ## Cómo retomar el trabajo
 
@@ -44,6 +51,7 @@ El objetivo es tener un sitio web profesional con identidad digital completa (do
 
 ## Archivos clave
 
-- `docs/setup/01-dominio-correos.md` — Paso a paso para registrar dominio y configurar Zoho Mail
+- `docs/setup/01-dominio-correos.md` — Paso a paso para registrar dominio y configurar Zoho Mail (completado)
+- `docs/setup/02-plan-sistema-admin.md` — **Plan detallado para ejecutar el sistema Casa Ágora Admin** (módulo cafetería primero)
 - `docs/decisiones/stack-tecnologico.md` — Decisiones de tecnología
 - `docs/progreso/` — Log cronológico de sesiones de trabajo
